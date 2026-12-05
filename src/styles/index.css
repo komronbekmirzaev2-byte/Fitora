@@ -1,0 +1,189 @@
+@import '@fontsource/manrope/400.css';
+@import '@fontsource/manrope/600.css';
+@import '@fontsource/manrope/700.css';
+@import '@fontsource/manrope/800.css';
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/inter/600.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #101114;
+  --panel: #181a20;
+  --card: #202229;
+  --ink: #f5f5f7;
+  --muted: #92949f;
+  --violet: #a78bfa;
+  --cyan: #79d6ff;
+  --sat: env(safe-area-inset-top, 0px);
+  --sar: env(safe-area-inset-right, 0px);
+  --sab: env(safe-area-inset-bottom, 0px);
+  --sal: env(safe-area-inset-left, 0px);
+  --nav-h: 56px;
+  --tab-h: 60px;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+html {
+  background: var(--bg);
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: Inter, system-ui, sans-serif;
+  overflow-x: hidden;
+  overscroll-behavior-y: none;
+  -webkit-tap-highlight-color: transparent;
+}
+h1,
+h2,
+h3,
+.font-display {
+  font-family: Manrope, Inter, system-ui, sans-serif;
+}
+button {
+  font: inherit;
+}
+::selection {
+  background: rgba(167, 139, 250, 0.4);
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold tracking-wide transition active:scale-[.97] select-none disabled:opacity-40 disabled:pointer-events-none;
+    min-height: 44px;
+  }
+  .btn-primary {
+    @apply btn text-bg;
+    background: linear-gradient(135deg, #a78bfa, #79d6ff);
+  }
+  .btn-primary:hover {
+    filter: brightness(1.08);
+  }
+  .btn-ghost {
+    @apply btn border border-white/10 bg-white/5 text-ink hover:bg-white/10;
+  }
+  .btn-icon {
+    @apply inline-flex items-center justify-center rounded-xl border border-white/10 bg-white/5 text-ink hover:bg-white/10 active:scale-95 transition select-none;
+    width: 44px;
+    height: 44px;
+  }
+  .panel {
+    @apply rounded-2xl border border-white/5 bg-panel;
+  }
+  .card {
+    @apply rounded-2xl border border-white/5 bg-card;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1.5 whitespace-nowrap rounded-full border border-white/10 bg-white/5 px-3.5 text-xs font-medium text-muted transition select-none;
+    min-height: 36px;
+  }
+  .chip[data-on='true'] {
+    @apply border-violet/60 bg-violet/15 text-ink;
+  }
+  .field {
+    @apply w-full rounded-xl border border-white/10 bg-white/5 px-3.5 text-sm text-ink placeholder:text-muted outline-none focus:border-violet/70;
+    min-height: 44px;
+  }
+  .label {
+    @apply mb-2 block text-[11px] font-semibold uppercase tracking-[.14em] text-muted;
+  }
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .pt-safe {
+    padding-top: var(--sat);
+  }
+  .pb-safe {
+    padding-bottom: var(--sab);
+  }
+}
+
+@media (max-width: 1023px) {
+  .field,
+  select.field,
+  input.field {
+    font-size: 16px; /* prevents the iOS zoom-jump when an input gets focus */
+  }
+}
+
+input[type='range'] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 28px;
+  background: transparent;
+}
+input[type='range']::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.14);
+}
+input[type='range']::-moz-range-track {
+  height: 4px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.14);
+}
+input[type='range']::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 22px;
+  height: 22px;
+  margin-top: -9px;
+  border-radius: 50%;
+  background: #fff;
+  border: 3px solid #a78bfa;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+input[type='range']::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #fff;
+  border: 3px solid #a78bfa;
+}
+
+.viewer-canvas,
+.viewer-canvas canvas {
+  touch-action: none;
+}
+
+/* the 3D stage fills its container, never causes page scroll */
+.stage {
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(120% 90% at 50% 35%, #23252e 0%, #15171c 62%, #101114 100%);
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+.skeleton {
+  background: linear-gradient(90deg, #202229 25%, #2a2d36 50%, #202229 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

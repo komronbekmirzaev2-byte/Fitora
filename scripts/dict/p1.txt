@@ -1,0 +1,260 @@
+3D quality|Качество 3D|3D sifati
+3D template used on the avatar|3D-шаблон, используемый на аватаре|Avatarda ishlatilgan 3D shablon
+75 pieces, each one a real 3D model. Tap “Try on” to dress your avatar.|75 вещей, каждая — настоящая 3D-модель. Нажмите «Примерить», чтобы одеть аватар.|75 ta buyum, har biri haqiqiy 3D model. Avatarni kiyintirish uchun «Kiyib ko‘rish» tugmasini bosing.
+@yourname|@вашеимя|@ismingiz
+A rule-based estimate from colour, contrast and layering rules, not an objective rating of taste.|Оценка по правилам: цвет, контраст и многослойность. Это не объективная оценка вкуса.|Rang, kontrast va qatlamlar qoidalariga asoslangan baho. Bu did bo‘yicha xolis baho emas.
+AI|ИИ|AI
+AI Stylist|ИИ-стилист|AI stilist
+About|О проекте|Loyiha haqida
+Accessories|Аксессуары|Aksessuarlar
+Account & cloud sync|Аккаунт и облако|Akkaunt va bulut
+Add outfits to this collection with the Collections button on a card.|Добавляйте образы в эту коллекцию кнопкой «Коллекции» на карточке.|Kartadagi «Kolleksiyalar» tugmasi orqali bu kolleksiyaga obrazlar qo‘shing.
+Add pieces with the “+” button in the collection, or upload a photo of your own clothes.|Добавляйте вещи кнопкой «+» или загрузите фото своей одежды.|Buyumlarni «+» tugmasi bilan qo‘shing yoki o‘z kiyimingiz rasmini yuklang.
+Add to favourites|В избранное|Sevimlilarga qo‘shish
+Add to wardrobe|В гардероб|Garderobga qo‘shish
+After|После|Keyin
+Alex|Алекс|Aleks
+All|Все|Hammasi
+All 3D is generated procedurally in your browser.|Вся 3D-графика создаётся прямо в вашем браузере.|Barcha 3D grafika brauzeringizda yaratiladi.
+Already in your wardrobe|Уже в гардеробе|Allaqachon garderobda
+Also use items from the catalogue (your wardrobe has {n} pieces)|Использовать и вещи из каталога (в гардеробе вещей: {n})|Katalogdagi buyumlardan ham foydalanish (garderobda {n} ta buyum bor)
+Analyse my current outfit|Разобрать мой текущий образ|Joriy obrazimni tahlil qilish
+Analyse my outfit|Разобрать мой образ|Obrazimni tahlil qilish
+Another one|Ещё вариант|Yana bittasi
+Any|Любой|Istalgan
+Ask your stylist…|Спросите стилиста…|Stilistdan so‘rang…
+Assemble|Собрать|Yig‘ish
+Athletic|Атлетичное|Sportcha
+Auto (recommended)|Авто (рекомендуется)|Avto (tavsiya etiladi)
+Automatic removal works from the photo's edges. Paint with the brush to fix leftovers.|Автоматическое удаление работает от краёв фото. Остатки можно подправить кистью.|Avtomatik o‘chirish rasm chetlaridan ishlaydi. Qoldiqlarni cho‘tka bilan tuzating.
+Avatar|Аватар|Avatar
+Back|Назад|Orqaga
+Backpack|Рюкзак|Ryukzak
+Bag|Сумка|Sumka
+Baggy Jeans|Мешковатые джинсы|Keng jinsi
+Baggy denim with a low-slung stack at the hem, belt loops and five pockets.|Мешковатый деним со складками у низа, шлёвками и пятью карманами.|Etagida burmalari, kamar halqalari va beshta cho‘ntagi bo‘lgan keng denim.
+Bags|Сумки|Sumkalar
+Base shape|Базовая форма|Asosiy shakl
+Base shorts|Базовые шорты|Asosiy shortilar
+Base soles|Базовая подошва|Asosiy taglik
+Base tank|Базовая майка|Asosiy mayka
+Baseball Cap|Бейсболка|Beysbolka
+Basketball Shoes|Баскетбольные кроссовки|Basketbol krossovkalari
+Basketball shoes with an ankle strap and chevron traction.|Баскетбольные кроссовки с ремешком на щиколотке и шевронным протектором.|To‘piqda tasmasi va shevron protektorli basketbol krossovkalari.
+Beanie|Шапка-бини|Bini shapka
+Before|До|Oldin
+Before / After|До / После|Oldin / Keyin
+Beige|Бежевый|Bej
+Biker-style leather jacket with lapel collar, zipper and chest pocket.|Кожаная куртка в байкерском стиле с лацканами, молнией и нагрудным карманом.|Yoqasi, zanjiri va ko‘krak cho‘ntagi bor mototsikl uslubidagi charm kurtka.
+Black|Чёрный|Qora
+Blue|Синий|Ko‘k
+Bob|Каре|Kare
+Body|Тело|Tana
+Bomber Jacket|Бомбер|Bomber
+Boots|Ботинки|Botinkalar
+Bottom Wear|Низ|Pastki kiyim
+Bottom wear|Низ|Pastki kiyim
+Bottoms|Низ|Pastki qism
+Breathable open mesh|Дышащая открытая сетка|Nafas oluvchi ochiq to‘r
+Broad|Широкое|Keng
+Brown|Коричневый|Jigarrang
+Browser storage is full or blocked – your changes may not survive a reload. Export your data in Profile.|Хранилище браузера заполнено или заблокировано — изменения могут не сохраниться после перезагрузки. Экспортируйте данные в профиле.|Brauzer xotirasi to‘lgan yoki bloklangan — o‘zgarishlar qayta yuklangandan so‘ng saqlanmasligi mumkin. Ma’lumotlarni profilda eksport qiling.
+Brush size|Размер кисти|Cho‘tka o‘lchami
+Build|Телосложение|Gavda tuzilishi
+Build a look and press Save in the builder.|Соберите образ и нажмите «Сохранить» в конструкторе.|Konstruktorda obraz yig‘ing va «Saqlash» tugmasini bosing.
+Build your outfit. Choose your clothes. Express yourself.|Собери свой образ. Выбери одежду. Выразись.|Obrazingizni yarating. Kiyimni tanlang. O‘zingizni ifodalang.
+Builder|Конструктор|Konstruktor
+Builder tabs|Вкладки конструктора|Konstruktor bo‘limlari
+Bun|Пучок|Tugun soch
+Burgundy|Бордовый|To‘q qizil
+Button Shirt|Рубашка на пуговицах|Tugmali ko‘ylak
+Button-up shirt with chest pocket, collar and buttoned cuffs.|Рубашка на пуговицах с нагрудным карманом, воротником и манжетами на пуговицах.|Ko‘krak cho‘ntagi, yoqasi va tugmali manjetlari bor ko‘ylak.
+Buzz|Бокс|Qisqa soch
+CREATE OUTFIT|СОЗДАТЬ ОБРАЗ|OBRAZ YARATISH
+CREATE YOUR|СОЗДАЙ СВОЙ|O‘ZINGIZNING
+CUSTOM|СВОЁ|MAXSUS
+Calendar|Календарь|Kalendar
+Campus|Кампус|Kampus
+Cancel|Отмена|Bekor qilish
+Canvas|Холст|Gazlama
+Carbon|Карбон|Karbon
+Carbon-fibre twill weave|Саржевое плетение из карбонового волокна|Karbon tolali sarj to‘qima
+Cargo|Карго|Kargo
+Cargo Pants|Брюки карго|Kargo shimlar
+Casual|Повседневный|Kundalik
+Casual Shoes|Повседневная обувь|Kundalik poyabzal
+Catalogue|Каталог|Katalog
+Categories|Категории|Toifalar
+Category|Категория|Toifa
+Change outfit for this day|Сменить образ на этот день|Shu kun uchun obrazni almashtirish
+Charcoal|Угольный|Ko‘mir rang
+Check your email to confirm|Проверьте почту для подтверждения|Tasdiqlash uchun pochtangizni tekshiring
+Choose a photo of your garment|Выберите фото вашей одежды|Kiyimingiz rasmini tanlang
+Choose an item from the catalogue to wear it here.|Выберите вещь в каталоге, чтобы надеть её здесь.|Bu yerda kiyish uchun katalogdan buyum tanlang.
+Choose an outfit for this day|Выбрать образ на этот день|Shu kun uchun obraz tanlash
+Chunky Runners|Массивные кроссовки|Qalin krossovkalar
+Chunky knit sweater with a rolled rib neck and cuffs.|Объёмный вязаный свитер с подвёрнутой резинкой на вороте и манжетах.|Burilgan yoqa va manjetli qalin trikotaj sviter.
+Chunky runner with a thick midsole and lugged outsole.|Массивные кроссовки с толстой промежуточной подошвой и рельефным протектором.|Qalin o‘rta taglik va relyefli protektorli krossovka.
+City for live weather|Город для актуальной погоды|Joriy ob-havo uchun shahar
+Classic Hoodie|Классическое худи|Klassik xudi
+Classic Pants|Классические брюки|Klassik shimlar
+Classic bomber with rib collar, cuffs and hem and a full zip.|Классический бомбер с резинкой на вороте, манжетах и низе, на молнии.|Yoqa, manjet va etagida rezinkasi bor, to‘liq zanjirli klassik bomber.
+Clean low-top sneakers with a side swoosh and flat laces.|Чистые низкие кеды с боковой галочкой и плоскими шнурками.|Yon chizig‘i va yassi bog‘ichli oddiy past krossovkalar.
+Clear chat|Очистить чат|Chatni tozalash
+Clear day|Ясный день|Ochiq kun
+Clear filters|Сбросить фильтры|Filtrlarni tozalash
+Clear search|Очистить поиск|Qidiruvni tozalash
+Close|Закрыть|Yopish
+Close menu|Закрыть меню|Menyuni yopish
+Close panel|Закрыть панель|Panelni yopish
+Close-cut slim tee that follows the body without feeling tight.|Приталенная футболка, повторяющая линии тела, но не сковывающая.|Tanaga mos, lekin siqmaydigan tor futbolka.
+Clothing|Одежда|Kiyim
+Cloud sync is optional and not configured in this build, so FITORA stores everything locally on this device (localStorage + IndexedDB). To enable accounts, set|Облачная синхронизация необязательна и в этой сборке не настроена, поэтому FITORA хранит всё локально на устройстве (localStorage + IndexedDB). Чтобы включить аккаунты, задайте|Bulut sinxronizatsiyasi ixtiyoriy va bu versiyada sozlanmagan, shuning uchun FITORA hamma narsani shu qurilmada saqlaydi (localStorage + IndexedDB). Akkauntlarni yoqish uchun quyidagilarni o‘rnating:
+Cobalt|Кобальт|Kobalt
+Cognac|Коньячный|Konyak rang
+Collection name|Название коллекции|Kolleksiya nomi
+Collections|Коллекции|Kolleksiyalar
+Color Match|Подбор цвета|Rang uyg‘unligi
+Colour|Цвет|Rang
+Compact crossbody bag with a flap and a strap worn across the chest.|Компактная сумка через плечо с клапаном и ремнём, носится через грудь.|Qopqoqli va ko‘krak orqali taqiladigan tasmali ixcham sumka.
+Continue|Продолжить|Davom etish
+Cotton|Хлопок|Paxta
+Could not read backup|Не удалось прочитать резервную копию|Zaxira nusxani o‘qib bo‘lmadi
+Could not read this image.|Не удалось прочитать это изображение.|Bu rasmni o‘qib bo‘lmadi.
+Could not save: |Не удалось сохранить: |Saqlab bo‘lmadi: 
+Cream|Кремовый|Krem rang
+Create Outfit|Создать образ|Obraz yaratish
+Create an outfit from my wardrobe|Собрать образ из моего гардероба|Garderobimdan obraz yaratish
+Create an outfit with AI|Создать образ с помощью ИИ|AI yordamida obraz yaratish
+Create account|Создать аккаунт|Akkaunt yaratish
+Create collection|Создать коллекцию|Kolleksiya yaratish
+Create outfit|Создать образ|Obraz yaratish
+Crewneck sweatshirt with ribbed neck, cuffs and hem.|Свитшот с круглым вырезом и резинкой на вороте, манжетах и низе.|Yoqa, manjet va etagida rezinkasi bor dumaloq yoqali svitshot.
+Crossbody Bag|Сумка через плечо|Yelkadan oshirib taqiladigan sumka
+Curly|Кудрявые|Jingalak
+Current look in the builder|Текущий образ в конструкторе|Konstruktordagi joriy obraz
+Custom|Своё|Maxsus
+Custom colour|Свой цвет|Maxsus rang
+Custom text (side of shoe)|Свой текст (сбоку на обуви)|Maxsus matn (poyabzal yonida)
+Cut / model|Крой / модель|Kesim / model
+Cut-out preview. Drag to paint.|Предпросмотр вырезки. Проведите, чтобы закрасить.|Qirqilgan ko‘rinish. Bo‘yash uchun suring.
+Dani|Дани|Dani
+Dark Indigo|Тёмный индиго|To‘q indigo
+Dark Wash|Тёмная варка|To‘q rang
+Deep Teal|Глубокий бирюзовый|To‘q firuza
+Delete|Удалить|O‘chirish
+Delete collection|Удалить коллекцию|Kolleksiyani o‘chirish
+Delete collection? Outfits stay saved.|Удалить коллекцию? Образы останутся сохранёнными.|Kolleksiyani o‘chirasizmi? Obrazlar saqlanib qoladi.
+Delete?|Удалить?|O‘chirilsinmi?
+Denim|Деним|Denim
+Denim Jacket|Джинсовая куртка|Jinsi kurtka
+Display|Отображение|Ko‘rinish
+Download from cloud|Скачать из облака|Bulutdan yuklab olish
+Downloaded from the cloud|Скачано из облака|Bulutdan yuklab olindi
+Downtown|Даунтаун|Shahar markazi
+Drag the frame to select the garment (or keep the whole photo).|Перетащите рамку, чтобы выделить вещь (или оставьте всё фото).|Kiyimni tanlash uchun ramkani suring (yoki butun rasmni qoldiring).
+Drag to resize panel|Потяните, чтобы изменить размер панели|Panel o‘lchamini o‘zgartirish uchun torting
+Drag to rotate · pinch to zoom|Вращайте пальцем · масштаб щипком|Aylantirish uchun suring · masshtab uchun chimting
+Drag to rotate · scroll to zoom|Вращайте мышью · масштаб колёсиком|Aylantirish uchun suring · masshtab uchun g‘ildirakni buring
+Dress your avatar first, then come back to find the real clothes.|Сначала оденьте аватар, затем возвращайтесь искать настоящую одежду.|Avval avatarni kiyintiring, keyin haqiqiy kiyimlarni qidirish uchun qaytib keling.
+Dropped shoulders, boxy body and long sleeves – a relaxed oversize silhouette.|Спущенные плечи, прямой корпус и длинные рукава — свободный оверсайз-силуэт.|Tushgan yelka, to‘g‘ri tana va uzun yenglar — erkin oversayz siluet.
+Duplicate|Дублировать|Nusxalash
+EXPLORE|КАТАЛОГ|KATALOG
+Edit|Правка|Tahrir
+Edit item|Редактировать вещь|Buyumni tahrirlash
+Email|Эл. почта|Elektron pochta
+Erase all local data|Стереть все локальные данные|Barcha mahalliy ma’lumotlarni o‘chirish
+Everyday crew-neck tee in soft cotton with a clean regular fit and ribbed collar.|Повседневная футболка с круглым вырезом из мягкого хлопка, прямого кроя, с резинкой на вороте.|Yumshoq paxtadan kundalik dumaloq yoqali futbolka, oddiy kesim, yoqasida rezinka.
+Everything you collected, customised or uploaded. Saved on this device.|Всё, что вы собрали, настроили или загрузили. Хранится на этом устройстве.|Siz yig‘gan, sozlagan yoki yuklagan hamma narsa. Shu qurilmada saqlanadi.
+Exploded view|Разнесённый вид|Ajratilgan ko‘rinish
+Explore|Каталог|Katalog
+Explore collection|Смотреть коллекцию|Kolleksiyani ko‘rish
+Export PNG|Экспорт PNG|PNG eksport
+Export backup (JSON)|Экспорт резервной копии (JSON)|Zaxira nusxani eksport qilish (JSON)
+Export failed: |Ошибка экспорта: |Eksport xatosi: 
+Extra-roomy hoodie with a dropped shoulder and a thick drawcord hood.|Очень свободное худи со спущенным плечом и капюшоном с толстым шнурком.|Tushgan yelkali va qalin bog‘ichli kapyushonli juda keng xudi.
+Extras|Допы|Qo‘shimcha
+Eyelets|Люверсы|Teshiklar
+Eyewear|Очки|Ko‘zoynak
+FITORA|FITORA|FITORA
+FITORA home|FITORA — главная|FITORA — bosh sahifa
+FITORA turns the pieces of your look into search queries and opens the shop’s own search page. No made-up products or prices.|FITORA превращает вещи вашего образа в поисковые запросы и открывает страницу поиска самого магазина. Никаких выдуманных товаров и цен.|FITORA obrazingizdagi buyumlarni qidiruv so‘rovlariga aylantiradi va do‘konning o‘z qidiruv sahifasini ochadi. To‘qib chiqarilgan tovar va narxlar yo‘q.
+Face|Лицо|Yuz
+Favourite|Избранное|Sevimli
+Favourites|Избранное|Sevimlilar
+Favourites only|Только избранное|Faqat sevimlilar
+Female|Женский|Ayol
+Filters|Фильтры|Filtrlar
+Find clothes|Найти одежду|Kiyim topish
+Fine-napped nubuck|Нубук с мелким ворсом|Mayda tukli nubuk
+Footer|Подвал сайта|Sayt pastki qismi
+Footwear|Обувь|Poyabzal
+Forest|Лесной|O‘rmon rang
+Full-zip hoodie with side pockets and metal zipper.|Худи на молнии с боковыми карманами и металлической молнией.|Yon cho‘ntaklari va metall zanjirli to‘liq zanjirli xudi.
+Get weather|Узнать погоду|Ob-havoni bilish
+Glossy|Глянцевый|Yaltiroq
+Glossy sunglasses with dark tinted lenses.|Глянцевые солнцезащитные очки с тёмными линзами.|To‘q linzali yaltiroq quyosh ko‘zoynagi.
+Goes well with {c}:|Хорошо сочетается с {c}:|{c} bilan yaxshi mos keladi:
+Graphics context was lost|Графический контекст потерян|Grafik kontekst yo‘qoldi
+Graphite|Графитовый|Grafit
+Green|Зелёный|Yashil
+Grey|Серый|Kulrang
+Grey Mix|Серый меланж|Kulrang melanj
+Hair colour|Цвет волос|Soch rangi
+Hair style|Причёска|Soch turmagi
+Handle|Ручка|Dasta
+Headwear|Головные уборы|Bosh kiyimlar
+Heather|Меланж|Melanj
+Heather Grey|Серый меланж|Kulrang melanj
+Heavy fleece hoodie with kangaroo pocket, drawcord hood and ribbed cuffs.|Плотное флисовое худи с карманом-кенгуру, капюшоном на шнурке и манжетами в резинку.|Kenguru cho‘ntagi, bog‘ichli kapyushoni va rezinkali manjetli qalin flis xudi.
+Heel Counter|Задник|Orqa qism
+Height|Рост|Bo‘y
+Height in centimetres|Рост в сантиметрах|Bo‘y santimetrda
+Hex colour|HEX-цвет|HEX rang
+High|Высокое|Yuqori
+High-gloss patent finish|Глянцевое лаковое покрытие|Yuqori yaltiroq lak qoplama
+High-top Sneakers|Высокие кеды|Baland krossovkalar
+High-top sneakers with an ankle patch and padded collar.|Высокие кеды с нашивкой на щиколотке и мягким воротником.|To‘pig‘ida yamoq va yumshoq yoqali baland krossovkalar.
+Hoodies|Худи|Xudilar
+Ideas: School, Summer, Winter, Everyday style|Идеи: Школа, Лето, Зима, На каждый день|G‘oyalar: Maktab, Yoz, Qish, Kundalik uslub
+If Uzum’s search page does not open, use|Если страница поиска Uzum не открывается, используйте|Agar Uzum qidiruv sahifasi ochilmasa, quyidagidan foydalaning:
+Import backup|Импорт резервной копии|Zaxira nusxani import qilish
+In wardrobe|В гардеробе|Garderobda
+In your wardrobe|В вашем гардеробе|Garderobingizda
+Indigo|Индиго|Indigo
+Ink|Чернильный|Siyoh rang
+Inner layer|Внутренний слой|Ichki qatlam
+Insulated winter parka with fur-trimmed hood and deep baffles.|Утеплённая зимняя парка с капюшоном с меховой отделкой и глубокими стёжками.|Mo‘ynali kapyushonli va chuqur tikilgan issiq qishki parka.
+Item name|Название вещи|Buyum nomi
+JPG, JPEG, PNG or WEBP up to 15 MB. Best results: the garment alone on a plain background.|JPG, JPEG, PNG или WEBP до 15 МБ. Лучший результат: одна вещь на однотонном фоне.|JPG, JPEG, PNG yoki WEBP, 15 MB gacha. Eng yaxshi natija: bir xil fonda yolg‘iz kiyim.
+Jackets|Куртки|Kurtkalar
+Jeans|Джинсы|Jinsilar
+Joggers|Джоггеры|Joggerlar
+Keep|Оставить|Qoldirish
+Khaki|Хаки|Xaki
+Knee-length shorts with belt loops and side pockets.|Шорты до колена со шлёвками и боковыми карманами.|Tizzagacha bo‘lgan, kamar halqalari va yon cho‘ntakli shortilar.
+Knit Sweater|Вязаный свитер|Trikotaj sviter
+Laces|Шнурки|Bog‘ichlar
+Language|Язык|Til
+Large messenger bag with a flap, worn across the body.|Большая сумка-мессенджер с клапаном, носится через плечо.|Qopqoqli, yelka orqali taqiladigan katta messenjer sumka.
+Layers on avatar|Слои на аватаре|Avatardagi qatlamlar
+Leather|Кожа|Charm
+Leather Jacket|Кожаная куртка|Charm kurtka
+Leo|Лео|Leo
+Light Wash|Светлая варка|Och rang
+Light water-resistant windbreaker with a packable hood.|Лёгкая водостойкая ветровка с компактно убирающимся капюшоном.|Yig‘iladigan kapyushonli yengil suv o‘tkazmaydigan shamolpana.
+Lightweight mesh running shoes with a pull tab.|Лёгкие сетчатые беговые кроссовки с петелькой.|Tortma ilgakli yengil to‘rli yugurish krossovkalari.
+Long|Длинные|Uzun
+Long T-Shirt|Длинная футболка|Uzun futbolka
+Longline tee that falls past the hip, made for layering.|Удлинённая футболка ниже бедра, создана для многослойности.|Son pastigacha tushadigan uzun futbolka, qatlam kiyish uchun.
+Low (best for weak phones)|Низкое (для слабых телефонов)|Past (kuchsiz telefonlar uchun)
+Low-top Sneakers|Низкие кеды|Past krossovkalar
+Lowers geometry detail, texture size and pixel ratio. Applies on the next rebuild of the figure.|Снижает детализацию геометрии, размер текстур и плотность пикселей. Применится при следующей пересборке фигуры.|Geometriya tafsilotini, tekstura o‘lchamini va piksel zichligini kamaytiradi. Figura keyingi qayta qurilganda qo‘llaniladi.
+Main|Главное меню|Asosiy
+Male|Мужской|Erkak
+Manual brush|Ручная кисть|Qo‘lda cho‘tka
+Material|Материал|Material
+Matte napped suede|Матовая замша с ворсом|Mat tukli zamsha
+Medium|Среднее|O‘rtacha
+Mesh|Сетка|To‘r
+Messenger Bag|Сумка-мессенджер|Messenjer sumka

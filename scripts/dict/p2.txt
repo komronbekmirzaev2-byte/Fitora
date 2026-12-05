@@ -1,0 +1,255 @@
+Mid Wash|Средняя варка|O‘rta rang
+Mid layer|Средний слой|O‘rta qatlam
+Midnight|Полночь|Yarim tun
+Midsole|Промежуточная подошва|O‘rta taglik
+Minimal casual lace-ups with a side stripe.|Минималистичные повседневные туфли на шнуровке с боковой полоской.|Yon chizig‘i bor minimalistik kundalik bog‘ichli poyabzal.
+Minimal wrist watch with a nylon strap.|Минималистичные наручные часы с нейлоновым ремешком.|Neylon tasmali minimalistik qo‘l soati.
+Mint|Мятный|Yalpiz rang
+Mira|Мира|Mira
+Mobile menu|Мобильное меню|Mobil menyu
+Moss|Мшистый|Moxli yashil
+Muscular|Мускулистое|Mushakli
+Mustard|Горчичный|Xantal rang
+My Wardrobe|Мой гардероб|Mening garderobim
+My item|Моя вещь|Mening buyumim
+Name|Название|Nomi
+Navy|Тёмно-синий|To‘q ko‘k
+New collection|Новая коллекция|Yangi kolleksiya
+Next month|Следующий месяц|Keyingi oy
+No collections yet|Коллекций пока нет|Hozircha kolleksiyalar yo‘q
+No saved outfits yet|Сохранённых образов пока нет|Hozircha saqlangan obrazlar yo‘q
+Nothing in this tab yet|В этой вкладке пока пусто|Bu bo‘limda hozircha hech narsa yo‘q
+Nothing matches|Ничего не найдено|Hech narsa topilmadi
+Nothing to search for yet|Пока нечего искать|Hozircha qidiradigan narsa yo‘q
+Nothing worn yet – pick items in the catalogue.|Пока ничего не надето — выберите вещи в каталоге.|Hozircha hech narsa kiyilmagan — katalogdan buyumlarni tanlang.
+Nubuck|Нубук|Nubuk
+Nylon|Нейлон|Neylon
+OWN STYLE.|СВОЙ СТИЛЬ.|O‘Z USLUBING.
+Oatmeal|Овсяный|Suli rang
+Occasion|Повод|Munosabat
+Off-white|Молочный|Oqish
+Olive|Оливковый|Zaytun rang
+Open|Открыть|Ochish
+Open / edit|Открыть / править|Ochish / tahrirlash
+Open Sneaker Studio (9 parts)|Открыть студию кроссовок (9 частей)|Krossovka studiyasini ochish (9 qism)
+Open and edit|Открыть и править|Ochish va tahrirlash
+Open in builder|Открыть в конструкторе|Konstruktorda ochish
+Open menu|Открыть меню|Menyuni ochish
+Open one to restore the avatar, every garment, colour, material and size.|Откройте образ, чтобы восстановить аватар, каждую вещь, цвет, материал и размер.|Avatar, har bir kiyim, rang, material va o‘lchamni tiklash uchun obrazni oching.
+Orange|Оранжевый|To‘q sariq
+Outdoor|На улице|Ko‘chada
+Outer layer|Верхний слой|Tashqi qatlam
+Outfit|Образ|Obraz
+Outfit Calendar|Календарь образов|Obrazlar kalendari
+Outfit name|Название образа|Obraz nomi
+Outfit of the Day|Образ дня|Kun obrazi
+Outfits|Образы|Obrazlar
+Outsole|Подошва|Tashqi taglik
+Oversize Hoodie|Оверсайз-худи|Oversayz xudi
+Oversize T-Shirt|Оверсайз-футболка|Oversayz futbolka
+Oxford Blue|Оксфордский синий|Oksford ko‘k
+Part to edit (tap the shoe or choose)|Часть для правки (нажмите на обувь или выберите)|Tahrirlanadigan qism (poyabzalni bosing yoki tanlang)
+Password|Пароль|Parol
+Pebbled grain with natural highlights|Зернистая фактура с естественными бликами|Tabiiy yaltirashli donador tuzilma
+Pieces|Вещи|Buyumlar
+Plan your saved looks for specific days.|Планируйте сохранённые образы на конкретные дни.|Saqlangan obrazlaringizni aniq kunlarga rejalashtiring.
+Polyester|Полиэстер|Poliester
+Ponytail|Хвост|Dum soch
+Previous month|Предыдущий месяц|Oldingi oy
+Print the photo on the front of the 3D top|Нанести фото на перед 3D-верха|Rasmni 3D yuqori kiyimning old tomoniga bosish
+Printed T-Shirt|Футболка с принтом|Bosma futbolka
+Profile|Профиль|Profil
+Profile data is saved in this browser automatically.|Данные профиля автоматически сохраняются в этом браузере.|Profil ma’lumotlari ushbu brauzerda avtomatik saqlanadi.
+Puffer Jacket|Пуховик|Pufer kurtka
+Put on a few items to see the style analysis.|Наденьте несколько вещей, чтобы увидеть анализ стиля.|Uslub tahlilini ko‘rish uchun bir nechta buyum kiying.
+Query language|Язык запроса|So‘rov tili
+Quiff|Кок|Kok soch
+Quilted baffle puffer jacket with stand collar and zipped pockets.|Стёганый пуховик со стойкой и карманами на молнии.|Tik yoqali va zanjirli cho‘ntakli tikilgan pufer kurtka.
+Random|Случайно|Tasodifiy
+Random outfit|Случайный образ|Tasodifiy obraz
+Random outfit is on your avatar|Случайный образ надет на аватар|Tasodifiy obraz avatarga kiygizildi
+Randomise character|Случайный персонаж|Tasodifiy qahramon
+Reading photo…|Читаю фото…|Rasm o‘qilmoqda…
+Ready-made characters|Готовые персонажи|Tayyor qahramonlar
+Ready-made looks|Готовые образы|Tayyor obrazlar
+Really erase everything?|Точно стереть всё?|Haqiqatan hammasini o‘chirasizmi?
+Red|Красный|Qizil
+Redo automatically|Повторить автоматически|Avtomatik qayta bajarish
+Regular|Обычное|Oddiy
+Regular T-Shirt|Обычная футболка|Oddiy futbolka
+Regular tee with a chest graphic printed on the fabric.|Обычная футболка с принтом на груди, нанесённым на ткань.|Ko‘kragida matoga bosilgan rasmi bor oddiy futbolka.
+Reload view|Перезагрузить вид|Ko‘rinishni qayta yuklash
+Remove|Убрать|Olib tashlash
+Remove background|Убрать фон|Fonni olib tashlash
+Remove from favourites|Убрать из избранного|Sevimlilardan olib tashlash
+Rename|Переименовать|Nomini o‘zgartirish
+Rename collection|Переименовать коллекцию|Kolleksiya nomini o‘zgartirish
+Reset|Сбросить|Tiklash
+Reset camera|Сбросить камеру|Kamerani tiklash
+Reset outfit|Сбросить образ|Obrazni tiklash
+Restore 3D view|Восстановить 3D-вид|3D ko‘rinishni tiklash
+Results come from the shop itself and may differ from the 3D model. Opening a shop never changes your saved looks.|Результаты предоставляет сам магазин, они могут отличаться от 3D-модели. Открытие магазина не меняет сохранённые образы.|Natijalarni do‘konning o‘zi beradi va 3D modeldan farq qilishi mumkin. Do‘konni ochish saqlangan obrazlaringizni o‘zgartirmaydi.
+Roomy daypack with a front pocket, zipper and padded shoulder straps.|Вместительный городской рюкзак с передним карманом, молнией и мягкими лямками.|Old cho‘ntagi, zanjiri va yumshoq yelka tasmalari bor sig‘imli kundalik ryukzak.
+Royal|Королевский синий|Qirollik ko‘ki
+Rugged lace-up boots with a block heel and lugged sole.|Прочные ботинки на шнуровке с устойчивым каблуком и рифлёной подошвой.|Barqaror poshnali va relyefli tagli mustahkam bog‘ichli botinkalar.
+Runners|Кроссовки для бега|Yugurish krossovkalari
+Running Shoes|Беговые кроссовки|Yugurish krossovkalari
+Sand|Песочный|Qum rang
+Save as new|Сохранить как новый|Yangi sifatida saqlash
+Save name|Сохранить название|Nomni saqlash
+Save sneaker to wardrobe|Сохранить кроссовки в гардероб|Krossovkani garderobga saqlash
+Save to wardrobe|Сохранить в гардероб|Garderobga saqlash
+Saved Outfits|Сохранённые образы|Saqlangan obrazlar
+Search|Поиск|Qidiruv
+Search clothes|Поиск одежды|Kiyim qidirish
+Search clothes…|Поиск одежды…|Kiyim qidirish…
+Search query|Поисковый запрос|Qidiruv so‘rovi
+Search the whole look in {shop}|Искать весь образ в {shop}|Butun obrazni {shop} da qidirish
+Select photo|Выбрать фото|Rasm tanlash
+Semi-translucent rubber|Полупрозрачная резина|Yarim shaffof rezina
+Send|Отправить|Yuborish
+Settings|Настройки|Sozlamalar
+Shirts|Рубашки|Ko‘ylaklar
+Shoe size (EU)|Размер обуви (EU)|Poyabzal o‘lchami (EU)
+Shoes|Обувь|Poyabzal
+Shoes always scale to the avatar's foot; EU size is saved with the outfit.|Обувь всегда масштабируется под ступню аватара; размер EU сохраняется вместе с образом.|Poyabzal doim avatar oyog‘iga moslashadi; EU o‘lchami obraz bilan saqlanadi.
+Shop|Магазин|Do‘kon
+Short|Короткие|Qisqa
+Shorts|Шорты|Shortilar
+Show more|Показать ещё|Yana ko‘rsatish
+Sign in|Войти|Kirish
+Sign out|Выйти|Chiqish
+Signal Red|Сигнальный красный|Signal qizil
+Signed in|Вход выполнен|Kirildi
+Signed out|Вы вышли|Chiqildi
+Six-panel baseball cap with a curved brim.|Шестипанельная бейсболка с изогнутым козырьком.|Egilgan soyabonli olti panelli beysbolka.
+Size (fit)|Размер (посадка)|O‘lcham (kelishi)
+Size changes how loose the garment sits on the body.|Размер определяет, насколько свободно вещь сидит на теле.|O‘lcham kiyimning tanaga qanchalik erkin tushishini belgilaydi.
+Skin tone|Тон кожи|Teri rangi
+Sky|Небесный|Osmon rang
+Slate|Сланцевый|Slanets rang
+Slim|Стройное|Ozg‘in
+Slim Fit T-Shirt|Приталенная футболка|Tor futbolka
+Slim Jeans|Узкие джинсы|Tor jinsilar
+Slim tapered denim with a clean ankle.|Узкий зауженный деним с открытой щиколоткой.|To‘pig‘i ochiq, torayuvchi tor denim.
+Smooth technical ripstop|Гладкий технический рипстоп|Silliq texnik ripstop
+Sneaker Studio|Студия кроссовок|Krossovka studiyasi
+Sneakers|Кроссовки|Krossovkalar
+Soft knitted surface|Мягкая вязаная поверхность|Yumshoq trikotaj sirt
+Soft matte cotton weave|Мягкое матовое хлопковое плетение|Yumshoq mat paxta to‘qima
+Soft straight sweatpants with elastic waistband and drawcord.|Мягкие прямые спортивные штаны с резинкой и шнурком на поясе.|Belida rezinka va bog‘ichi bor yumshoq to‘g‘ri sport shimlar.
+Something went wrong on this page|На этой странице что-то пошло не так|Bu sahifada nimadir xato ketdi
+Sora|Сора|Sora
+Sort by|Сортировка|Saralash
+Sport|Спорт|Sport
+Sport Mode|Спортивный режим|Sport rejimi
+Sporty satin-twill finish|Спортивная атласно-саржевая отделка|Sportcha atlas-sarj pardoz
+Step {n} of 4|Шаг {n} из 4|{n}-qadam, jami 4 ta
+Stone|Каменный|Tosh rang
+Straight Jeans|Прямые джинсы|To‘g‘ri jinsilar
+Straight-leg jeans with classic five-pocket detailing and contrast stitching.|Прямые джинсы с классическими пятью карманами и контрастной строчкой.|Klassik besh cho‘ntakli va kontrast tikuvli to‘g‘ri jinsilar.
+Street Rider|Уличный райдер|Ko‘cha rayderi
+Style Score|Оценка стиля|Uslub bahosi
+Stylist|Стилист|Stilist
+Suede|Замша|Zamsha
+Sunglasses|Солнцезащитные очки|Quyosh ko‘zoynagi
+Sure?|Уверены?|Ishonchingiz komilmi?
+Surface texture|Текстура поверхности|Sirt teksturasi
+Surface texture on|Текстура поверхности включена|Sirt teksturasi yoqilgan
+Sweaters|Свитеры|Sviterlar
+Sweatpants|Спортивные штаны|Sport shimlar
+Sweatshirt|Свитшот|Svitshot
+Sweatshirts|Свитшоты|Svitshotlar
+Swoosh Side|Боковая галочка|Yon chiziq
+Synced to the cloud|Синхронизировано с облаком|Bulutga sinxronlandi
+T-Shirts|Футболки|Futbolkalar
+Tabs|Вкладки|Bo‘limlar
+Tailored classic trousers with a pressed crease.|Классические брюки строгого кроя с отглаженной стрелкой.|Dazmollangan o‘qli klassik kesimdagi shimlar.
+Tailoring…|Подгоняю по фигуре…|Figuraga moslanmoqda…
+Tan|Загар|Qo‘ng‘ir
+Tapered joggers with an elastic waist, drawcord and rib cuffs.|Зауженные джоггеры с резинкой на поясе, шнурком и манжетами в рубчик.|Belida rezinka, bog‘ich va manjetli torayuvchi joggerlar.
+Taupe|Серо-коричневый|Kulrang-jigarrang
+Text colour|Цвет текста|Matn rangi
+The 3D view hit a problem|Проблема с 3D-видом|3D ko‘rinishda muammo yuz berdi
+The outfit is on your avatar|Образ надет на аватар|Obraz avatarga kiygizildi
+The sneaker is also worn by your avatar in the builder.|Эти кроссовки также надеты на аватар в конструкторе.|Bu krossovka konstruktordagi avatarda ham kiyilgan.
+Thinking…|Думаю…|O‘ylayapman…
+This can happen when the device is low on GPU memory.|Это бывает, когда на устройстве не хватает видеопамяти.|Qurilmada video xotira yetishmaganda shunday bo‘lishi mumkin.
+This file is not a FITORA backup.|Этот файл не является резервной копией FITORA.|Bu fayl FITORA zaxira nusxasi emas.
+Toe Box|Носок|Burun qismi
+Tongue|Язычок|Til
+Top Wear|Верх|Yuqori kiyim
+Top wear|Верх|Yuqori kiyim
+Tops|Верх|Yuqori qism
+Tortoise|Черепаховый|Toshbaqa rang
+Trail Shoes|Трейловые кроссовки|Trail krossovkalari
+Trail shoes with a toe bumper and deep lugs.|Трейловые кроссовки с бампером на носке и глубоким протектором.|Burun himoyasi va chuqur protektorli trail krossovkalari.
+Translucent rubber|Прозрачная резина|Shaffof rezina
+Trousers|Брюки|Shimlar
+Trucker denim jacket with contrast stitching and two chest pockets.|Джинсовая куртка-трекер с контрастной строчкой и двумя нагрудными карманами.|Kontrast tikuvli va ikkita ko‘krak cho‘ntakli denim trakker kurtka.
+Try again|Попробовать снова|Qayta urinib ko‘ring
+Try another search or clear the filters.|Попробуйте другой запрос или сбросьте фильтры.|Boshqa so‘rov kiriting yoki filtrlarni tozalang.
+Try on|Примерить|Kiyib ko‘rish
+Twill weave with warp/weft contrast|Саржевое плетение с контрастом основы и утка|Tanda va arqoq kontrastli sarj to‘qima
+Type|Тип|Turi
+UPLOAD YOUR CLOTHES|ЗАГРУЗИ СВОЮ ОДЕЖДУ|KIYIMINGIZNI YUKLANG
+UPLOADED|ЗАГРУЖЕНО|YUKLANGAN
+Undo|Отменить|Bekor qilish
+Untitled outfit|Образ без названия|Nomsiz obraz
+Update|Обновить|Yangilash
+Upload clothes|Загрузить одежду|Kiyim yuklash
+Upload to cloud|Загрузить в облако|Bulutga yuklash
+Upload your clothes|Загрузите свою одежду|Kiyimingizni yuklang
+Upper Base|Основа верха|Yuqori asos
+Urban Minimal|Городской минимализм|Shahar minimalizmi
+Use in builder|Использовать в конструкторе|Konstruktorda ishlatish
+Use the current look as “Before”|Использовать текущий образ как «До»|Joriy obrazni «Oldin» sifatida ishlatish
+Use whole photo|Использовать всё фото|Butun rasmni ishlatish
+Utility cargo pants with big thigh pockets and cuffed hems.|Практичные брюки карго с большими карманами на бёдрах и подворотами.|Katta son cho‘ntaklari va buklangan etakli amaliy kargo shimlar.
+Violet|Фиолетовый|Binafsha
+Volt|Вольт|Volt
+WORN|НАДЕТО|KIYILGAN
+Wardrobe|Гардероб|Garderob
+Warm knitted beanie with a folded cuff.|Тёплая вязаная шапка-бини с отворотом.|Buklangan manjetli issiq trikotaj bini shapka.
+Washed Blue|Выбеленный синий|Yuvilgan ko‘k
+Watch|Часы|Soat
+Wear|Надеть|Kiyish
+Wear it|Надеть|Kiyish
+Weather|Погода|Ob-havo
+What is missing in my wardrobe?|Чего не хватает в моём гардеробе?|Garderobimda nima yetishmayapti?
+What is missing?|Чего не хватает?|Nima yetishmayapti?
+White|Белый|Oq
+Wide Pants|Широкие брюки|Keng shimlar
+Wide-leg trousers with a sharp centre crease.|Широкие брюки с чёткой стрелкой по центру.|O‘rtasida aniq o‘qi bor keng shimlar.
+Windbreaker|Ветровка|Shamolpana
+Winter Jacket|Зимняя куртка|Qishki kurtka
+Winter Walk|Зимняя прогулка|Qishki sayr
+Wool|Шерсть|Jun
+Working…|Работаю…|Ishlayapman…
+Worth adding to your wardrobe|Стоит добавить в гардероб|Garderobga qo‘shishga arziydi
+Wrist|Запястье|Bilak
+YOUR STYLE. YOUR RULES.|ТВОЙ СТИЛЬ. ТВОИ ПРАВИЛА.|SENING USLUBING. SENING QOIDALARING.
+Yellow|Жёлтый|Sariq
+Your browser blocked some tabs. Allow pop-ups for this site, or open the items one by one.|Браузер заблокировал часть вкладок. Разрешите всплывающие окна для этого сайта или открывайте вещи по одной.|Brauzer ba’zi oynalarni blokladi. Bu sayt uchun qalqib chiquvchi oynalarga ruxsat bering yoki buyumlarni birma-bir oching.
+Your data|Ваши данные|Sizning ma’lumotlaringiz
+Your personal stylist builds looks from your wardrobe, weather and occasion.|Персональный стилист собирает образы из вашего гардероба с учётом погоды и повода.|Shaxsiy stilistingiz garderobingiz, ob-havo va munosabatga qarab obrazlar yaratadi.
+Your style. Your rules.|Твой стиль. Твои правила.|Sening uslubing. Sening qoidalaring.
+Your wardrobe is empty|Ваш гардероб пуст|Garderobingiz bo‘sh
+Zip Hoodie|Худи на молнии|Zanjirli xudi
+added to your wardrobe|добавлено в гардероб|garderobga qo‘shildi
+and|и|va
+cm|см|sm
+colour|цвет|rang
+e.g. FITORA|напр. FITORA|masalan, FITORA
+empty|пусто|bo‘sh
+is on your avatar|надето на аватар|avatarga kiygizildi
+material|материал|material
+picked by AI|подобрано ИИ|AI tanladi
+picked by rules, no AI|подобрано по правилам, без ИИ|qoidalar bo‘yicha tanlangan, AIsiz
+rain|дождь|yomg‘ir
+saved|сохранено|saqlandi
+the same query through Google|тот же запрос через Google|xuddi shu so‘rov Google orqali
+{n} items|Вещей: {n}|{n} ta buyum
+{n} pieces|Вещей: {n}|{n} ta buyum
+{n} pieces in this look|Вещей в образе: {n}|Obrazda {n} ta buyum
+— none —|— нет —|— yo‘q —

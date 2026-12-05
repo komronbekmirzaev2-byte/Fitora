@@ -1,0 +1,50 @@
+<!doctype html><html><body style="margin:0;background:#15161b">
+<canvas id="c" width="1000" height="1000"></canvas>
+<script type="module">
+// Development harness: renders the real engine avatar (no UI) for visual checks. Not part of the production build.
+import * as THREE from 'three';
+import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
+import { buildAvatarGroup } from '/src/engine/AvatarGenerator/index.js';
+import { loadHumanAssets } from '/src/engine/HumanGeometry/realBody.js';
+import { PRESETS } from '/src/data/presets.js';
+const q = new URLSearchParams(location.search);
+const preset = PRESETS[+(q.get('p') || 0)];
+const avatar = { ...preset.avatar, ...JSON.parse(q.get('a') || '{}') };
+const outfit = q.get('o') ? JSON.parse(q.get('o')) : preset.outfit;
+const W = +(q.get('w') || 1000), Hh = +(q.get('h') || 1000);
+const canvas = document.getElementById('c'); canvas.width = W; canvas.height = Hh;
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+const scene = new THREE.Scene(); scene.background = new THREE.Color('#2a2c33');
+scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture;
+scene.add(new THREE.HemisphereLight('#ffffff', '#2a2c36', 0.45));
+const d = new THREE.DirectionalLight('#fff', 1.9); d.position.set(2.5, 3.5, 3); scene.add(d);
+const d2 = new THREE.DirectionalLight('#9fb6ff', 0.9); d2.position.set(-3, 2, -2.5); scene.add(d2);
+await loadHumanAssets();
+const t0 = performance.now();
+const g = buildAvatarGroup({ avatar, outfit, quality: 'high' });
+const ms = performance.now() - t0;
+g.rotation.y = (+(q.get('yaw') || 0)) * Math.PI / 180;
+scene.add(g);
+const H = g.userData.info.height;
+const cam = new THREE.PerspectiveCamera(+(q.get('fov') || 26), W / Hh, 0.02, 50);
+const v = q.get('v') || 'full';
+const views = {
+  full: [[0, H * 0.53, 4.4], [0, H * 0.52, 0]],
+  face: [[0, H - 0.11, 0.62], [0, H - 0.115, 0]],
+  upper: [[0, H * 0.78, 1.7], [0, H * 0.74, 0]],
+  lower: [[0, H * 0.3, 2.0], [0, H * 0.27, 0]],
+  feet: [[0.25, 0.25, 0.9], [0.05, 0.06, 0]],
+  hand: [[0.5, H * 0.5, 0.9], [0.2, H * 0.5, 0]],
+  shoe2: [[0.5, 0.45, 0.75], [0.0, 0.07, 0.05]],
+  shoe: [[0.62, 0.16, 0.42], [0.1, 0.06, 0.04]],
+  hem: [[0.25, H * 0.47, 0.9], [0, H * 0.46, 0]],
+};
+const [p, l] = views[v] || views.full;
+cam.position.set(...p); cam.lookAt(...l);
+renderer.render(scene, cam);
+document.title = 'ready ' + ms.toFixed(0) + 'ms real=' + g.userData.real;
+if (q.get('dump')) g.traverse((o) => { if (o.isMesh) { const b = new THREE.Box3().setFromObject(o); console.log('MESH', o.name, o.userData.slot, o.userData.slotRole, b.min.y.toFixed(3), b.max.y.toFixed(3), b.min.x.toFixed(3), b.max.x.toFixed(3)); } });
+console.log('BUILD', ms.toFixed(0), 'ms', JSON.stringify(g.userData.info));
+</script></body></html>

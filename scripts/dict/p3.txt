@@ -1,0 +1,72 @@
+Home|Главная|Bosh sahifa
+TOP WEAR|ВЕРХ|YUQORI KIYIM
+BOTTOM WEAR|НИЗ|PASTKI KIYIM
+FOOTWEAR|ОБУВЬ|POYABZAL
+Hats|Головные уборы|Bosh kiyimlar
+Watches|Часы|Soatlar
+Glasses|Очки|Ko‘zoynaklar
+Everyday|На каждый день|Kundalik
+School|Школа|Maktab
+Summer|Лето|Yoz
+Winter|Зима|Qish
+Walk|Прогулка|Sayr
+Party|Вечеринка|Ziyofat
+Work|Работа|Ish
+Hot (28°+)|Жарко (28°+)|Issiq (28°+)
+Warm (18–27°)|Тепло (18–27°)|Iliq (18–27°)
+Cool (8–17°)|Прохладно (8–17°)|Salqin (8–17°)
+Cold (below 8°)|Холодно (ниже 8°)|Sovuq (8° dan past)
+Rain|Дождь|Yomg‘ir
+Pick a stylish casual outfit with black sneakers|Подбери стильный повседневный образ с чёрными кроссовками|Qora krossovkali zamonaviy kundalik obraz tanla
+What should I wear for a walk today?|Что надеть на прогулку сегодня?|Bugun sayrga nima kiysam bo‘ladi?
+Make an outfit for a school day|Собери образ для школы|Maktab kuni uchun obraz yig‘
+Completeness|Полнота образа|Obraz to‘liqligi
+Colour harmony|Гармония цветов|Ranglar uyg‘unligi
+Contrast|Контраст|Kontrast
+Style consistency|Единство стиля|Uslub birligi
+Layering|Многослойность|Qatlamlilik
+tip.addTop|Добавьте верхнюю вещь — футболку, рубашку или свитер.|Yuqori kiyim qo‘shing — futbolka, ko‘ylak yoki sviter.
+tip.addBottom|Добавьте низ — джинсы, брюки или шорты.|Pastki kiyim qo‘shing — jinsi, shim yoki shorti.
+tip.addShoes|Добавьте обувь, чтобы образ был завершённым.|Obraz tugal bo‘lishi uchun poyabzal qo‘shing.
+tip.tooManyColours|Слишком много ярких цветов, которые спорят друг с другом. Оставьте один акцент, остальное сделайте нейтральным.|Bir-biri bilan bahslashuvchi yorqin ranglar juda ko‘p. Bitta urg‘u qoldiring, qolganini neytral qiling.
+tip.nearHues|Два похожих, но не одинаковых цвета выглядят случайно. Сделайте их одинаковыми или заметно разными.|Bir-biriga yaqin, lekin bir xil bo‘lmagan ikki rang tasodifiy ko‘rinadi. Ularni bir xil yoki sezilarli farqli qiling.
+tip.monotone|Всё одного нейтрального цвета — спокойно, но немного плоско. Добавьте одну контрастную вещь или аксессуар.|Hammasi bitta neytral rangda — xotirjam, lekin biroz bir xil. Bitta kontrast buyum yoki aksessuar qo‘shing.
+tip.accent|Один яркий акцент на нейтральной базе — надёжная схема.|Neytral asosda bitta yorqin urg‘u — ishonchli yechim.
+tip.accessoryLoud|Яркий аксессуар поверх нескольких цветов перегружает образ. Выберите нейтральный.|Bir necha rang ustiga yorqin aksessuar obrazni og‘irlashtiradi. Neytralini tanlang.
+tip.lowContrast|Верх и низ почти одного тона. Сделайте один светлее или темнее для контраста.|Yuqori va pastki qism deyarli bir xil tonda. Kontrast uchun birini ochroq yoki to‘qroq qiling.
+tip.mixedStyle|Классические и спортивные вещи вместе смотрятся неровно. Выберите один стиль.|Klassik va sport buyumlari birga notekis ko‘rinadi. Bitta uslubni tanlang.
+tip.balanced|Образ сбалансирован по цвету, контрасту и стилю.|Obraz rang, kontrast va uslub bo‘yicha muvozanatli.
+The AI is not configured on the server yet: set ANTHROPIC_API_KEY (see README). Random outfit and Style Score work without it.|ИИ ещё не настроен на сервере: задайте ANTHROPIC_API_KEY (см. README). Случайный образ и оценка стиля работают и без него.|AI serverda hali sozlanmagan: ANTHROPIC_API_KEY ni kiriting (README ga qarang). Tasodifiy obraz va uslub bahosi usiz ham ishlaydi.
+Cannot reach the FITORA server. Start the app with npm run dev or npm start so that /api is available.|Нет связи с сервером FITORA. Запустите приложение через npm run dev или npm start, чтобы был доступен /api.|FITORA serveriga ulanib bo‘lmadi. /api mavjud bo‘lishi uchun ilovani npm run dev yoki npm start orqali ishga tushiring.
+Too many requests. Please wait a minute.|Слишком много запросов. Подождите минуту.|So‘rovlar juda ko‘p. Bir daqiqa kuting.
+The AI took too long to answer. Try again.|ИИ слишком долго отвечал. Попробуйте ещё раз.|AI juda uzoq javob berdi. Qayta urinib ko‘ring.
+The AI service returned an error. Check the API key and model name on the server.|Сервис ИИ вернул ошибку. Проверьте API-ключ и название модели на сервере.|AI xizmati xato qaytardi. Serverda API kalit va model nomini tekshiring.
+Something went wrong. Try again.|Что-то пошло не так. Попробуйте ещё раз.|Nimadir xato ketdi. Qayta urinib ko‘ring.
+City not found|Город не найден|Shahar topilmadi
+Could not load the weather|Не удалось загрузить погоду|Ob-havoni yuklab bo‘lmadi
+Uploaded|Загружено|Yuklangan
+Photo|Фото|Rasm
+Crop|Обрезка|Qirqish
+Details|Детали|Tafsilotlar
+Added to My Wardrobe|Добавлено в «Мой гардероб»|«Mening garderobim»ga qo‘shildi
+Backup restored (uploaded photos are not part of the JSON backup)|Резервная копия восстановлена (загруженные фото в JSON-копию не входят)|Zaxira nusxa tiklandi (yuklangan rasmlar JSON nusxaga kirmaydi)
+Custom sneaker saved to your wardrobe|Свои кроссовки сохранены в гардероб|Maxsus krossovka garderobga saqlandi
+Outfit duplicated|Образ продублирован|Obraz nusxalandi
+Outfit reset|Образ сброшен|Obraz tiklandi
+PNG exported|PNG экспортирован|PNG eksport qilindi
+Removed from wardrobe|Удалено из гардероба|Garderobdan olib tashlandi
+My outfit|Мой образ|Mening obrazim
+No file selected|Файл не выбран|Fayl tanlanmadi
+Unsupported format. Please use JPG, JPEG, PNG or WEBP.|Неподдерживаемый формат. Используйте JPG, JPEG, PNG или WEBP.|Qo‘llab-quvvatlanmaydigan format. JPG, JPEG, PNG yoki WEBP dan foydalaning.
+File is too large (max 15 MB).|Файл слишком большой (максимум 15 МБ).|Fayl juda katta (eng ko‘pi bilan 15 MB).
+The image could not be decoded. It may be corrupted.|Не удалось расшифровать изображение. Возможно, файл повреждён.|Rasmni o‘qib bo‘lmadi. Fayl shikastlangan bo‘lishi mumkin.
+The image has no pixels.|В изображении нет пикселей.|Rasmda piksellar yo‘q.
+Could not encode image|Не удалось закодировать изображение|Rasmni kodlab bo‘lmadi
+Cloud sync is not configured|Облачная синхронизация не настроена|Bulut sinxronizatsiyasi sozlanmagan
+Sign in first|Сначала войдите|Avval tizimga kiring
+Create|Создать|Yaratish
+Find|Найти|Topish
+tab.tops|Верх|Yuqori
+tab.bottoms|Низ|Pastki
+tab.shoes|Обувь|Poyabzal
+tab.extras|Допы|Aksessuar

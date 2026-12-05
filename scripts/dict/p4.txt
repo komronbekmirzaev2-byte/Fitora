@@ -1,0 +1,185 @@
+ and the FITORA catalogue| и каталога FITORA| va FITORA katalogidan
+A close-up of the material of each piece you wear: weave, pile, shine. Drag to turn it.|Материал каждой надетой вещи крупным планом: плетение, ворс, блеск. Потяните, чтобы повернуть.|Kiyilgan har bir buyum materiali yaqin masofadan: to‘qima, tuk, yaltiroqlik. Aylantirish uchun torting.
+A jacket that repels rain|Куртка, отталкивающая дождь|Yomg‘irni o‘tkazmaydigan kurtka
+A light jacket or a warm layer|Лёгкая куртка или тёплый слой|Yengil kurtka yoki issiq qatlam
+A warm hat|Тёплая шапка|Issiq shapka
+A windproof outer layer|Ветрозащитный верхний слой|Shamoldan himoyalovchi ustki qatlam
+Absorbs moisture, dries slowly|Впитывает влагу, сохнет медленно|Namlikni shimadi, sekin quriydi
+Add a light jacket: {name}|Добавить лёгкую куртку: {name}|Yengil kurtka qo‘shish: {name}
+Add a rain-repelling jacket: {name}|Добавить куртку от дождя: {name}|Yomg‘irbop kurtka qo‘shish: {name}
+Add a top: {name}|Добавить верх: {name}|Ustki kiyim qo‘shish: {name}
+Add a warm hat: {name}|Добавить тёплую шапку: {name}|Issiq shapka qo‘shish: {name}
+Add a warm jacket: {name}|Добавить тёплую куртку: {name}|Issiq kurtka qo‘shish: {name}
+Add bottoms: {name}|Добавить низ: {name}|Pastki kiyim qo‘shish: {name}
+Add shoes: {name}|Добавить обувь: {name}|Poyabzal qo‘shish: {name}
+All one colour: this adds some life.|Всё в одном цвете: эта вещь оживит образ.|Hammasi bir rangda: bu buyum obrazni jonlantiradi.
+An anti-slip sole|Нескользящая подошва|Sirpanmaydigan taglik
+An insulated jacket or puffer|Утеплённая куртка или пуховик|Issiq kurtka yoki puxovik
+Another variant|Другой вариант|Boshqa variant
+Anti-slip sole|Нескользящая подошва|Sirpanmaydigan taglik
+Applied: {s}|Применено: {s}|Qo‘llandi: {s}
+Apply|Применить|Qo‘llash
+Breathable|Дышащая|Havo o‘tkazuvchan
+Breathable and soft|Дышит и мягкий на ощупь|Havo o‘tkazadi va yumshoq
+Breathes worse than cotton|Дышит хуже хлопка|Paxtadan yomonroq havo o‘tkazadi
+Brushed, fluffy fleece pile|Начёсанный пушистый ворс флиса|Taralgan, momiq flis tuki
+Build the look|Собрать образ|Obraz yig‘ish
+Casual shoes|Повседневная обувь|Kundalik poyabzal
+Change shoes to {name}|Сменить обувь на {name}|Poyabzalni {name} ga almashtirish
+Change the jacket to {name}|Сменить куртку на {name}|Kurtkani {name} ga almashtirish
+Changes saved|Изменения сохранены|O‘zgarishlar saqlandi
+Characteristics|Характеристики|Xususiyatlar
+City, e.g. Tashkent|Город, например Ташкент|Shahar, masalan Toshkent
+Classic Oxford Shoes|Классические туфли-оксфорды|Klassik oksford tufli
+Classic for formal shoes|Классика для строгой обуви|Rasmiy poyabzal uchun klassika
+Classic shoes|Классическая обувь|Klassik poyabzal
+Classic smooth-leather oxford shoes on a slim last with a thin leather sole.|Классические оксфорды из гладкой кожи на узкой колодке с тонкой кожаной подошвой.|Ingichka qolipdagi, yupqa charm taglikli silliq charm klassik oksfordlar.
+Compare|Сравнить|Solishtirish
+Compare outfits|Сравнить образы|Obrazlarni solishtirish
+Compare with a saved outfit|Сравнить с сохранённым образом|Saqlangan obraz bilan solishtirish
+Compare with a saved outfit…|Сравнить с сохранённым образом…|Saqlangan obraz bilan solishtirish…
+Concrete changes from your wardrobe{c}. Nothing changes until you press Apply.|Конкретные изменения из вашего гардероба{c}. Ничего не меняется, пока вы не нажмёте «Применить».|Garderobingizdan{c} aniq o‘zgarishlar. «Qo‘llash» ni bosmaguningizcha hech narsa o‘zgarmaydi.
+Could not prepare the picture for photo search.|Не удалось подготовить картинку для поиска по фото.|Rasm bo‘yicha qidiruv uchun rasmni tayyorlab bo‘lmadi.
+Create your own piece|Создать свою вещь|O‘z buyumingizni yarating
+Current outfit|Текущий образ|Joriy obraz
+Custom shoes saved to your wardrobe|Своя обувь сохранена в гардероб|O‘z poyabzalingiz garderobga saqlandi
+Customise|Настроить|Sozlash
+Decline|Отклонить|Rad etish
+Dense cotton twill|Плотный хлопковый твил|Zich paxta tvil
+Describe a look in your own words: colour, season, occasion, pieces. It is built from your wardrobe without AI.|Опишите образ своими словами: цвет, сезон, повод, вещи. Он соберётся из вашего гардероба без ИИ.|Obrazni o‘z so‘zlaringiz bilan tasvirlang: rang, mavsum, sabab, buyumlar. U garderobingizdan SIsiz yig‘iladi.
+Describe the look|Опишите образ|Obrazni tasvirlang
+Detailed|Подробно|Batafsil
+Does not let water in|Не пропускает воду|Suv o‘tkazmaydi
+Down (puffer)|Пух (пуховик)|Par (puxovik)
+Dries fast, blows through in wind|Быстро сохнет, продувается на ветру|Tez quriydi, shamolda shamol o‘tadi
+Durable, softens with wear|Прочный, со временем становится мягче|Pishiq, kiyilgan sari yumshaydi
+E.g. black winter look for the office|Например: чёрный зимний образ для офиса|Masalan: ofis uchun qora qishki obraz
+Enter your city to get advice for today’s weather.|Введите город, чтобы получить советы по сегодняшней погоде.|Bugungi ob-havo bo‘yicha maslahat olish uchun shaharni kiriting.
+Fabric View|Просмотр ткани|Matoni ko‘rish
+Find in a shop|Найти в магазине|Do‘kondan topish
+Find similar in a shop|Найти похожее в магазине|Do‘kondan o‘xshashini topish
+Fine nap, more durable than suede|Тонкий ворс, прочнее замши|Mayin tuk, zamshdan pishiqroq
+Fit|Посадка|Andoza
+Fleece|Флис|Flis
+Footwear filters|Фильтры обуви|Poyabzal filtrlari
+For today’s weather|По сегодняшней погоде|Bugungi ob-havoga
+Grippy and waterproof|Хорошее сцепление, не пропускает воду|Yaxshi ilashadi, suv o‘tkazmaydi
+High-gloss lacquer finish|Глянцевое лаковое покрытие|Yaltiroq lak qoplama
+High-tops|Высокие кеды|Baland kedlar
+Highest warmth for its weight|Максимум тепла при малом весе|Og‘irligiga nisbatan eng issiq
+Holds shape, dries fast|Держит форму, быстро сохнет|Shaklini saqlaydi, tez quriydi
+Improve my look|Улучши мой образ|Obrazimni yaxshila
+Insulated|Утеплённая|Issiqlantirilgan
+Insulated lace-up winter boots with a shearling cuff and a deep-lug sole.|Утеплённые зимние ботинки на шнуровке с меховой опушкой и глубоким протектором.|Mo‘ynali yoqali, chuqur protektorli, bog‘ichli issiq qishki botinkalar.
+Insulated winter shoes|Утеплённая зимняя обувь|Issiq qishki poyabzal
+It is cold: an insulated outer layer keeps you warm.|Холодно: утеплённый верхний слой сохранит тепло.|Sovuq: issiq ustki qatlam sizni isitadi.
+It is hot outside.|На улице жарко.|Tashqarida issiq.
+Laminated waterproof shell fabric with taped seams|Ламинированная водонепроницаемая ткань с проклеенными швами|Choklari yelimlangan laminatsiyalangan suv o‘tkazmaydigan mato
+Length|Длина|Uzunlik
+Length, fit, print|Длина, посадка, принт|Uzunlik, andoza, naqsh
+Lets vapour out (breathable membrane)|Выводит пар (дышащая мембрана)|Bug‘ni chiqaradi (havo o‘tkazuvchi membrana)
+Light and warm|Лёгкий и тёплый|Yengil va issiq
+Light, breathable shoes|Лёгкая дышащая обувь|Yengil, havo o‘tkazadigan poyabzal
+Light, strong, wind-resistant|Лёгкий, прочный, защищает от ветра|Yengil, pishiq, shamoldan himoyalaydi
+Live weather from Open-Meteo (free, no key). Advice uses the real characteristics of your pieces.|Актуальная погода от Open-Meteo (бесплатно, без ключа). Советы учитывают реальные характеристики ваших вещей.|Open-Meteo dan joriy ob-havo (bepul, kalitsiz). Maslahatlar buyumlaringizning haqiqiy xususiyatlarini hisobga oladi.
+Loafers|Лоферы|Loferlar
+Look|Образ|Obraz
+Looks good — no changes to suggest for this season and weather.|Выглядит хорошо — для этого сезона и погоды менять нечего.|Yaxshi ko‘rinadi — bu mavsum va ob-havo uchun o‘zgartirish shart emas.
+Loses warmth when soaked|Теряет тепло, если промокнет|Ho‘l bo‘lsa, issiqligini yo‘qotadi
+Material for search|Материал для поиска|Qidiruv uchun material
+Mid-season|Демисезон|Mavsumlararo
+Mid-season weather changes quickly.|В межсезонье погода быстро меняется.|Mavsumlar orasida ob-havo tez o‘zgaradi.
+More|Ещё|Yana
+Most heat is lost through the head.|Много тепла уходит через голову.|Ko‘p issiqlik bosh orqali yo‘qoladi.
+My piece: {name}|Моя вещь: {name}|Mening buyumim: {name}
+Natural odour resistance|Естественно устойчив к запахам|Tabiiy ravishda hidga chidamli
+Needs care against water stains|Нужна защита от водных пятен|Suv dog‘laridan himoya talab qiladi
+Next|Далее|Keyingi
+No jacket: it is hot|Без куртки: жарко|Kurtkasiz: issiq
+Not enough matching pieces. Turn on the catalogue or add pieces to your wardrobe.|Не хватает подходящих вещей. Включите каталог или добавьте вещи в гардероб.|Mos buyumlar yetarli emas. Katalogni yoqing yoki garderobga buyum qo‘shing.
+Not everything was found in your pieces: you can look for the missing item in a shop from its card.|Не всё нашлось среди ваших вещей: недостающую вещь можно найти в магазине через её карточку.|Hammasi buyumlaringiz orasida topilmadi: yetishmayotganini kartochkasi orqali do‘kondan izlashingiz mumkin.
+Not for rain or cold|Не для дождя и холода|Yomg‘ir va sovuq uchun emas
+Not insulated|Не утеплённая|Issiqlantirilmagan
+Open Shoe Studio (9 parts)|Открыть студию обуви (9 деталей)|Poyabzal studiyasini ochish (9 qism)
+Outfit Generator|Генератор образов|Obraz generatori
+Pick an outfit|Выберите образ|Obrazni tanlang
+Polished smooth calf leather|Полированная гладкая телячья кожа|Silliqlangan buzoq charmi
+Print|Принт|Naqsh
+Print / text on the chest|Принт / надпись на груди|Ko‘krakdagi naqsh / yozuv
+Print colour|Цвет принта|Naqsh rangi
+Quilted shell filled with down|Стёганая ткань с пуховым наполнителем|Par to‘ldirilgan qavima mato
+Rain is expected.|Ожидается дождь.|Yomg‘ir kutilmoqda.
+Rain is expected: these shoes are neither waterproof nor water-resistant.|Ожидается дождь: эта обувь не водонепроницаемая и не водостойкая.|Yomg‘ir kutilmoqda: bu poyabzal suv o‘tkazmaydigan ham, suvga chidamli ham emas.
+Repels water only with a coating|Отталкивает воду только с пропиткой|Suvni faqat qoplama bilan itaradi
+Rigid, light inserts|Жёсткие лёгкие вставки|Qattiq, yengil qo‘shimchalar
+Save|Сохранить|Saqlash
+Save and try on|Сохранить и примерить|Saqlash va kiyib ko‘rish
+Save changes|Сохранить изменения|O‘zgarishlarni saqlash
+Save outfits or generate looks to compare them.|Сохраните образы или сгенерируйте их, чтобы сравнить.|Solishtirish uchun obrazlarni saqlang yoki yarating.
+Save shoes to wardrobe|Сохранить обувь в гардероб|Poyabzalni garderobga saqlash
+Saved to your wardrobe as your own piece|Сохранено в гардероб как ваша вещь|Garderobga o‘z buyumingiz sifatida saqlandi
+Search by photo (Google Lens)|Поиск по фото (Google Lens)|Rasm bo‘yicha qidirish (Google Lens)
+Season|Сезон|Mavsum
+Sensitive to water without impregnation|Без пропитки боится воды|Shimdiruvsiz suvdan qo‘rqadi
+Several complete looks at once. Winter sets get a warm jacket and insulated shoes; summer sets have no jacket.|Сразу несколько готовых образов. В зимних — тёплая куртка и утеплённая обувь, в летних — без куртки.|Bir yo‘la bir nechta tayyor obraz. Qishkilarida issiq kurtka va issiq poyabzal, yozgilarida kurtka yo‘q.
+Shoe Studio|Студия обуви|Poyabzal studiyasi
+Shoe type|Тип обуви|Poyabzal turi
+Shoes finish the look.|Обувь завершает образ.|Poyabzal obrazni yakunlaydi.
+Show declined suggestions again|Снова показать отклонённые советы|Rad etilgan maslahatlarni qayta ko‘rsatish
+Size|Размер|O‘lcham
+Sleeves|Рукава|Yenglar
+Slip-on suede loafers with a low heel.|Замшевые лоферы без шнуровки на низком каблуке.|Past poshnali, bog‘ichsiz zamsh loferlar.
+Smart|Деловой|Rasmiy
+Smart Weather|Умная погода|Aqlli ob-havo
+Smooth leather|Гладкая кожа|Silliq charm
+Smooth, polished finish|Гладкая полированная поверхность|Silliq, sayqallangan yuza
+Soft cushioning|Мягкая амортизация|Yumshoq amortizatsiya
+Sport shoes|Спортивная обувь|Sport poyabzali
+Sporty|Спортивный|Sport uslubi
+Sporty and formal pieces are mixed: this keeps one style.|Спортивные и строгие вещи смешаны: эта вещь сохранит один стиль.|Sport va rasmiy buyumlar aralashgan: bu buyum bitta uslubni saqlaydi.
+Step {n} of {m}|Шаг {n} из {m}|{m} dan {n}-qadam
+Style Builder|Конструктор стиля|Uslub konstruktori
+Summer set|Летний комплект|Yozgi to‘plam
+Swap for {name}|Заменить на {name}|{name} ga almashtirish
+Synthetic|Синтетика|Sintetika
+Take off the jacket|Снять куртку|Kurtkani yechish
+Textile|Текстиль|Tekstil
+The look has no bottoms yet.|В образе пока нет низа.|Obrazda hali pastki kiyim yo‘q.
+The look has no top yet.|В образе пока нет верха.|Obrazda hali ustki kiyim yo‘q.
+The picture was downloaded. In Google Lens choose “Upload a file” and select it.|Картинка скачана. В Google Lens выберите «Загрузить файл» и укажите её.|Rasm yuklab olindi. Google Lens da «Faylni yuklash» ni tanlang va uni ko‘rsating.
+The piece is saved on this device. You can change it later from its card in the wardrobe.|Вещь сохраняется на этом устройстве. Изменить её можно позже через карточку в гардеробе.|Buyum shu qurilmada saqlanadi. Keyinroq uni garderobdagi kartochkasi orqali o‘zgartirishingiz mumkin.
+The shoes are also worn by your avatar in the builder.|Эта обувь также надета на аватар в конструкторе.|Bu poyabzal konstruktordagi avatarga ham kiydirilgan.
+The shop’s own search results open in a new tab. FITORA does not show prices or stock – they are only on the shop’s page and may differ from the 3D model.|Результаты поиска самого магазина откроются в новой вкладке. FITORA не показывает цены и наличие — они есть только на странице магазина и могут отличаться от 3D-модели.|Do‘konning o‘z qidiruv natijalari yangi oynada ochiladi. FITORA narx va mavjudlikni ko‘rsatmaydi — ular faqat do‘kon sahifasida va 3D modeldan farq qilishi mumkin.
+These shoes are not made for this season.|Эта обувь не для этого сезона.|Bu poyabzal bu mavsum uchun emas.
+This combination scores higher on colour and style rules.|Это сочетание лучше по правилам цвета и стиля.|Bu uyg‘unlik rang va uslub qoidalari bo‘yicha yaxshiroq.
+This piece|Эта вещь|Bu buyum
+Tobacco|Табачный|Tamaki rang
+Too many bright colours: a calmer piece balances the look.|Слишком много ярких цветов: спокойная вещь уравновесит образ.|Yorqin ranglar juda ko‘p: sokinroq buyum obrazni muvozanatlaydi.
+Top and bottom are the same tone: this adds contrast.|Верх и низ одного тона: эта вещь добавит контраст.|Ustki va pastki kiyim bir tusda: bu buyum kontrast qo‘shadi.
+Two close but different colours clash: this one matches better.|Два близких, но разных цвета спорят: эта вещь сочетается лучше.|Ikki yaqin, lekin har xil rang to‘qnashadi: bu buyum yaxshiroq mos keladi.
+Upper material|Материал верха|Ustki qism materiali
+Use “Improve my look” below to fix what is missing in one tap.|Нажмите «Улучши мой образ», чтобы добавить недостающее в одно касание.|Yetishmayotganini bir bosishda qo‘shish uchun «Obrazimni yaxshila» dan foydalaning.
+Velvety nap|Бархатистый ворс|Baxmalsimon tuk
+Very breathable|Отлично дышит|Juda yaxshi havo o‘tkazadi
+Warm even when slightly damp|Греет, даже когда слегка влажная|Biroz nam bo‘lsa ham isitadi
+Water-resistant|Водостойкая|Suvga chidamli
+Waterproof|Водонепроницаемая|Suv o‘tkazmaydigan
+Waterproof membrane|Водонепроницаемая мембрана|Suv o‘tkazmaydigan membrana
+Waterproof or water-resistant shoes|Водонепроницаемая или водостойкая обувь|Suv o‘tkazmaydigan yoki suvga chidamli poyabzal
+Waterproof: water does not get in (membrane, sealed seams). Water-resistant: repels light rain for a while. Only one of them can be chosen.|Водонепроницаемая: вода не проникает внутрь (мембрана, проклеенные швы). Водостойкая: какое-то время отталкивает лёгкий дождь. Можно выбрать только одно.|Suv o‘tkazmaydigan: suv ichkariga kirmaydi (membrana, yelimlangan choklar). Suvga chidamli: yengil yomg‘irni bir muddat itaradi. Faqat bittasini tanlash mumkin.
+Wear the right one|Надеть правый|O‘ngdagisini kiyish
+Wind-resistant and durable|Защищает от ветра, прочная|Shamoldan himoyalaydi, pishiq
+Winter Boots|Зимние ботинки|Qishki botinkalar
+Winter boots|Зимние ботинки|Qishki botinkalar
+Winter set|Зимний комплект|Qishki to‘plam
+Your browser blocked the new tab. Allow pop-ups for this site.|Браузер заблокировал новую вкладку. Разрешите всплывающие окна для этого сайта.|Brauzer yangi oynani blokladi. Bu sayt uchun qalqib chiquvchi oynalarga ruxsat bering.
+Your shoes are not insulated, and it is cold.|Ваша обувь не утеплённая, а на улице холодно.|Poyabzalingiz issiqlantirilmagan, tashqarida esa sovuq.
+Your text, e.g. a name or a date|Ваш текст, например имя или дата|Matningiz, masalan ism yoki sana
+km/h|км/ч|km/soat
+nice to have|желательно|ma’qul
+not in your wardrobe|нет в вашем гардеробе|garderobingizda yo‘q
+Black winter look for the office|Чёрный зимний образ для офиса|Ofis uchun qora qishki obraz
+Summer sporty look with white sneakers|Летний спортивный образ с белыми кроссовками|Oq krossovkali yozgi sport obrazi
+Jeans and a hoodie for a walk in the rain|Джинсы и худи на прогулку в дождь|Yomg‘irda sayr uchun jinsi va xudi
+Beige casual look for autumn|Бежевый повседневный образ на осень|Kuz uchun bej kundalik obraz
+Classic|Классика|Klassika

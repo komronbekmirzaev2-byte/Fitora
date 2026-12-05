@@ -1,0 +1,36 @@
+<!doctype html><html><body style="margin:0;background:#222">
+<canvas id="c" width="1200" height="900"></canvas>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
+const q = new URLSearchParams(location.search);
+const gender = q.get('g') || 'male';
+const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('c'), antialias: true });
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+const scene = new THREE.Scene(); scene.background = new THREE.Color('#3a3d45');
+scene.add(new THREE.HemisphereLight('#fff', '#334', 0.8));
+const d = new THREE.DirectionalLight('#fff', 2.2); d.position.set(2, 3, 3); scene.add(d);
+const d2 = new THREE.DirectionalLight('#9bf', 0.8); d2.position.set(-3, 2, -2); scene.add(d2);
+const cam = new THREE.PerspectiveCamera(26, 1200 / 900, 0.05, 50);
+const view = q.get('v') || 'full';
+const yaw = +(q.get('yaw') || 0);
+new GLTFLoader().load(`/models/human-${gender}.glb`, (g) => {
+  const body = g.scene.getObjectByName('body');
+  const m = new THREE.MeshStandardMaterial({ color: '#e0b090', roughness: 0.6, vertexColors: true });
+  body.material = m;
+  const lash = g.scene.getObjectByName('lashes'); if (lash) lash.material = new THREE.MeshStandardMaterial({ color: '#111', side: THREE.DoubleSide });
+  const mi = q.get('morph'); if (mi) body.morphTargetInfluences[+mi] = 1;
+  if (q.get('mask')) { new THREE.TextureLoader().load('/models/skin-masks.png', (t) => { t.flipY = false; m.map = t; m.color.set('#fff'); m.needsUpdate = true; render(); }); }
+  g.scene.rotation.y = yaw * Math.PI / 180;
+  scene.add(g.scene);
+  render();
+});
+function render() {
+  if (view === 'face') { cam.position.set(0, 1.66, 0.75); cam.lookAt(0, 1.64, 0); }
+  else if (view === 'hand') { cam.position.set(0.25, 0.8, 1.1); cam.lookAt(0.2, 0.8, 0); } else if (view === 'hand2') { cam.position.set(1.2, 0.8, 0.2); cam.lookAt(0.2, 0.8, 0); }
+  else if (view === 'foot') { cam.position.set(0.5, 0.3, 0.9); cam.lookAt(0.1, 0.05, 0); }
+  else { cam.position.set(0, 0.95, 4.6); cam.lookAt(0, 0.92, 0); }
+  renderer.render(scene, cam);
+  document.title = 'ready';
+}
+</script></body></html>
